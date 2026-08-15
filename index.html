@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solstice Retreat Club — Landing Page</title>
+<meta name="description" content="A pixel-inspired recreation of a premium retreat-club brochure, rebuilt as a warm, editorial landing page with hand-drawn illustrations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="back-link" href="https://aris901.github.io/arielportofolio/#projects">← Back to portfolio</a>
+
+<header class="nav-wrap">
+  <nav class="nav">
+    <a href="#top" class="logo">
+      <svg viewBox="0 0 40 40" class="logo-mark" aria-hidden="true">
+        <circle cx="20" cy="10" r="3.2" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M4 29 L14 13 L20 21 L26 11 L36 29 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+      </svg>
+      Solstice
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#philosophy">Philosophy</a>
+      <a href="#tiers">Programs</a>
+      <a href="#venue">The Lodge</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="#contact" class="btn-outline nav-cta">Get in Touch</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">A private club for premium group retreats</p>
+      <h1>Solstice Retreat Club</h1>
+      <p class="hero-desc">
+        We host the operations, the logistics, and the land — so retreat leaders can focus only on
+        their people, their energy, and their practice.
+      </p>
+      <div class="hero-actions">
+        <a href="#tiers" class="btn-solid">View Programs</a>
+        <a href="#philosophy" class="btn-outline">Our Philosophy →</a>
+      </div>
+    </div>
+    <svg class="hero-shape" viewBox="0 0 1600 220" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 90 C 150 40 260 130 420 70 C 600 0 760 120 940 60 C 1120 0 1280 110 1600 40 V220 H0 Z" fill="var(--olive)"/>
+    </svg>
+    <div class="hero-brand">
+      <svg viewBox="0 0 40 40" class="logo-mark" aria-hidden="true">
+        <circle cx="20" cy="10" r="3.2" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M4 29 L14 13 L20 21 L26 11 L36 29 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+      </svg>
+      <span>SOLSTICE RETREAT CLUB</span>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section class="section section-olive" id="philosophy">
+    <div class="split">
+      <div class="split-copy">
+        <span class="kicker">Our Philosophy</span>
+        <h2>Presence is the new luxury.</h2>
+        <p>What we value most can't be counterfeited, and it can't be bought as a standard package.
+          It's carried through people, through land, through a culture of hospitality — real food,
+          a quiet shoreline, a fire under real stars.</p>
+        <p>Solstice exists for the moments a glossy itinerary can't manufacture: space, time, and the
+          feeling of arriving somewhere that was actually expecting you.</p>
+      </div>
+      <div class="split-art">
+        <svg viewBox="0 0 420 420" class="blob-art blob-1" aria-hidden="true">
+          <path d="M40 120 C20 200 60 300 140 340 C220 380 320 360 370 280 C410 210 390 110 320 60 C250 10 150 20 100 60 C70 84 55 96 40 120 Z" fill="var(--olive)"/>
+          <path d="M110 260 L180 150 L230 220 L280 140" fill="none" stroke="var(--gold)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+          <circle cx="290" cy="120" r="14" fill="none" stroke="var(--gold)" stroke-width="3"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFER -->
+  <section class="section" id="offer">
+    <div class="split reverse">
+      <div class="split-art">
+        <svg viewBox="0 0 420 340" class="blob-art blob-2" aria-hidden="true">
+          <path d="M50 60 C10 110 20 220 90 270 C160 320 280 320 340 260 C390 210 380 110 320 60 C260 10 150 0 100 30 C80 42 65 48 50 60 Z" fill="var(--beige-deep)"/>
+          <rect x="130" y="120" width="160" height="100" rx="6" fill="none" stroke="var(--ink)" stroke-width="2"/>
+          <path d="M130 150 H290 M130 180 H260" stroke="var(--ink)" stroke-width="2" opacity="0.6"/>
+          <circle cx="150" cy="135" r="6" fill="var(--gold)"/>
+        </svg>
+      </div>
+      <div class="split-copy">
+        <span class="kicker">The Offer</span>
+        <h2>Your focus: people. Our focus: everything else.</h2>
+        <p><strong>Your focus</strong> — the people, the energy, the practice you lead.</p>
+        <p><strong>Our care</strong> — every part of the host side and on-the-ground operations.</p>
+        <ul class="check-list">
+          <li>Freedom from organizational overhead</li>
+          <li>Service and comfort built for your group</li>
+          <li>A setting that adds to your retreat, not around it</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING TIERS -->
+  <section class="section section-olive" id="tiers">
+    <div class="section-head center">
+      <span class="kicker">Programs</span>
+      <h2>Two ways to host with us</h2>
+    </div>
+    <div class="tiers-grid">
+      <article class="tier-card">
+        <h3>Essential</h3>
+        <p class="tier-desc">Lodging and meals, with full run of the grounds.</p>
+        <ul class="tier-features">
+          <li>Shared or private lodging</li>
+          <li>Full board, three meals a day</li>
+          <li>Access to communal hall &amp; fire circle</li>
+          <li>Standard booking terms</li>
+        </ul>
+        <a href="#contact" class="btn-outline">Enquire</a>
+      </article>
+      <article class="tier-card featured">
+        <span class="tier-badge">Signature</span>
+        <h3>Signature Edition</h3>
+        <p class="tier-desc">Everything in Essential, plus a fully hosted experience.</p>
+        <ul class="tier-features">
+          <li>Curated welcome dinner service</li>
+          <li>Yoga hall &amp; sound equipment included</li>
+          <li>Fireside evening service</li>
+          <li>One signature excursion included</li>
+          <li>Complimentary organizer suite (10+ guests)</li>
+        </ul>
+        <a href="#contact" class="btn-solid">Enquire</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- SIGNATURE EXPERIENCES -->
+  <section class="section" id="experiences">
+    <div class="section-head">
+      <span class="kicker">Signature Experiences</span>
+      <h2>Two evenings your group will talk about for years</h2>
+    </div>
+
+    <div class="experience">
+      <h3>Sunset Beach Picnic</h3>
+      <p>A private table set directly on the sand, timed to the light: low cushions, warm textiles,
+        a fixed tasting menu, and nothing between your group and the horizon.</p>
+      <div class="thumb-row">
+        <svg viewBox="0 0 100 100" class="thumb blob-3" aria-hidden="true"><rect width="100" height="100" fill="var(--gold-dim)"/><path d="M10 70 H90 M20 55 L50 30 L80 55" stroke="var(--gold)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg viewBox="0 0 100 100" class="thumb blob-1" aria-hidden="true"><rect width="100" height="100" fill="var(--olive-dim)"/><circle cx="50" cy="50" r="22" fill="none" stroke="var(--cream)" stroke-width="3"/></svg>
+        <svg viewBox="0 0 100 100" class="thumb blob-2" aria-hidden="true"><rect width="100" height="100" fill="var(--beige-deep)"/><path d="M20 80 L50 20 L80 80 Z" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/></svg>
+        <svg viewBox="0 0 100 100" class="thumb blob-4" aria-hidden="true"><rect width="100" height="100" fill="var(--gold-dim)"/><path d="M15 50 Q50 15 85 50 Q50 85 15 50 Z" fill="none" stroke="var(--gold)" stroke-width="3"/></svg>
+      </div>
+    </div>
+
+    <div class="experience">
+      <h3>Traditional Cooking Workshop</h3>
+      <p>Your group splits into teams and cooks alongside a local host — over an open flame, with
+        recipes carried through family rather than written down. Ends the way it should: at a shared table.</p>
+      <div class="thumb-row">
+        <svg viewBox="0 0 100 100" class="thumb blob-2" aria-hidden="true"><rect width="100" height="100" fill="var(--olive-dim)"/><circle cx="50" cy="55" r="20" fill="none" stroke="var(--cream)" stroke-width="3"/><path d="M50 35 V25" stroke="var(--cream)" stroke-width="3"/></svg>
+        <svg viewBox="0 0 100 100" class="thumb blob-4" aria-hidden="true"><rect width="100" height="100" fill="var(--beige-deep)"/><path d="M25 30 Q50 20 75 30 L70 75 Q50 85 30 75 Z" fill="none" stroke="var(--ink)" stroke-width="3"/></svg>
+        <svg viewBox="0 0 100 100" class="thumb blob-1" aria-hidden="true"><rect width="100" height="100" fill="var(--gold-dim)"/><path d="M20 50 H80 M50 20 V80" stroke="var(--gold)" stroke-width="3"/></svg>
+        <svg viewBox="0 0 100 100" class="thumb blob-3" aria-hidden="true"><rect width="100" height="100" fill="var(--olive-dim)"/><path d="M30 70 L50 30 L70 70 Z" fill="none" stroke="var(--cream)" stroke-width="3" stroke-linejoin="round"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNATURE JOURNEYS -->
+  <section class="section section-olive" id="journeys">
+    <div class="section-head center">
+      <span class="kicker">Authored Journeys</span>
+      <h2>Two routes off the tourist map</h2>
+    </div>
+    <div class="journeys-grid">
+      <article class="journey-card">
+        <svg viewBox="0 0 80 80" class="journey-icon" aria-hidden="true">
+          <path d="M10 60 L28 24 L40 44 L50 20 L70 60 Z" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <h3>Wild Ridge Trail</h3>
+        <p>A slow ascent through forest and waterfall, ending at a family homestead — a shared
+          meal in the yard, and an easy walk back down through the trees at dusk.</p>
+        <span class="journey-price">Priced per group</span>
+      </article>
+      <article class="journey-card">
+        <svg viewBox="0 0 80 80" class="journey-icon" aria-hidden="true">
+          <rect x="20" y="18" width="40" height="46" rx="2" fill="none" stroke="var(--gold)" stroke-width="2"/>
+          <path d="M28 30 H52 M28 40 H52 M28 50 H44" stroke="var(--gold)" stroke-width="2" opacity="0.8"/>
+        </svg>
+        <h3>Sacred Grove Walk</h3>
+        <p>A quiet route through old chapels and untouched groves that don't appear on the usual
+          maps — a walking meditation through the region's oldest stones.</p>
+        <span class="journey-price">Priced per group</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- VENUE -->
+  <section class="section" id="venue">
+    <div class="section-head center">
+      <span class="kicker">The Property</span>
+      <h2>Aqua Ridge Lodge</h2>
+      <p class="section-desc">A quiet, gated retreat five minutes from the shore — private enough to hear yourself think.</p>
+    </div>
+
+    <div class="infra-grid">
+      <div class="infra-card">
+        <h3>Accommodation</h3>
+        <ul>
+          <li>10 two-room barn houses, private kitchen &amp; deck</li>
+          <li>2 organizer suites with private entrance</li>
+        </ul>
+      </div>
+      <div class="infra-card">
+        <h3>Common Areas</h3>
+        <ul>
+          <li>Multi-use hall (75 capacity)</li>
+          <li>Fire circle, hammocks &amp; wild beach path</li>
+        </ul>
+      </div>
+      <div class="infra-card">
+        <h3>Safety</h3>
+        <ul>
+          <li>Gated grounds, 24/7 camera coverage</li>
+          <li>Free parking, stable Wi-Fi</li>
+        </ul>
+      </div>
+      <div class="infra-card">
+        <h3>Location</h3>
+        <ul>
+          <li>300 m to the shore</li>
+          <li>15 min to the nearest town</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="gallery-strip">
+      <svg viewBox="0 0 200 160" class="gallery-item blob-1" aria-hidden="true"><rect width="200" height="160" fill="var(--beige-deep)"/><path d="M20 130 L60 60 L100 100 L140 40 L180 130 Z" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/></svg>
+      <svg viewBox="0 0 200 160" class="gallery-item blob-3" aria-hidden="true"><rect width="200" height="160" fill="var(--gold-dim)"/><circle cx="100" cy="80" r="34" fill="none" stroke="var(--gold)" stroke-width="3"/></svg>
+      <svg viewBox="0 0 200 160" class="gallery-item blob-2" aria-hidden="true"><rect width="200" height="160" fill="var(--olive-dim)"/><path d="M40 120 Q100 40 160 120" stroke="var(--cream)" stroke-width="3" fill="none"/></svg>
+      <svg viewBox="0 0 200 160" class="gallery-item blob-4" aria-hidden="true"><rect width="200" height="160" fill="var(--beige-deep)"/><rect x="60" y="50" width="80" height="60" rx="8" fill="none" stroke="var(--ink)" stroke-width="3"/></svg>
+    </div>
+  </section>
+
+  <!-- QUOTE BANNER -->
+  <section class="quote-banner">
+    <div class="quote-copy">
+      <svg viewBox="0 0 40 40" class="logo-mark" aria-hidden="true">
+        <circle cx="20" cy="10" r="3.2" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M4 29 L14 13 L20 21 L26 11 L36 29 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+      </svg>
+      <h2>Solstice Retreat Club</h2>
+      <p class="quote-tag">create honestly.</p>
+    </div>
+    <div class="quote-art">
+      <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="500" height="400" fill="var(--olive)"/>
+        <path d="M0 260 L100 180 L180 240 L260 140 L500 250 V400 H0 Z" fill="var(--olive-dim)"/>
+        <circle cx="380" cy="90" r="26" fill="none" stroke="var(--gold)" stroke-width="2"/>
+        <path d="M60 300 Q120 260 180 300" stroke="var(--cream)" stroke-width="2" fill="none" opacity="0.6"/>
+      </svg>
+      <blockquote>“The clearest path to an honest business is an honest life.”</blockquote>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="section trust-section">
+    <p class="trust-text">
+      We believe the host side isn't just a place to sleep — it's part of the experience itself.
+      That's why we don't sell standard packages. Every program is built to protect the organizer's
+      original idea, and strengthen it through space, service, and a setting that's actually real.
+    </p>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-olive contact-section" id="contact">
+    <div class="section-head center">
+      <span class="kicker">Get in Touch</span>
+      <h2>Let's talk about your program</h2>
+      <p class="section-desc">
+        Tell us your group size and dates, and we'll put together a proposal built around your retreat.
+      </p>
+    </div>
+    <a href="mailto:hello@solstice-retreat.example" class="btn-solid btn-lg">Email the Team</a>
+    <p class="fine-print">This is a fictional demo brand built for portfolio purposes — not a real company.</p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Solstice Retreat Club — a design demo built by Ariel Kalambay.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
