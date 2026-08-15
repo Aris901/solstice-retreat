@@ -64,6 +64,26 @@ img, svg { max-width: 100%; display: block; }
 
 .back-link:hover { color: var(--ink); border-color: var(--ink); }
 
+.lang-select {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1200;
+  background: var(--cream);
+  border: 1px solid var(--border);
+  color: var(--ink);
+  font-family: "EB Garamond", serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.4rem 0.6rem;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.lang-select:hover { border-color: var(--gold); color: var(--gold); }
+.lang-select option { background: var(--cream); color: var(--ink); }
+
 /* ---------- buttons ---------- */
 .btn-solid {
   display: inline-block;

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Solstice Retreat Club — Landing Page</title>
-<meta name="description" content="A pixel-inspired recreation of a premium retreat-club brochure, rebuilt as a warm, editorial landing page with hand-drawn illustrations.">
+<title data-i18n="meta.title">Solstice Retreat Club — Landing Page</title>
+<meta name="description" data-i18n-attr="content" data-i18n="meta.description" content="A pixel-inspired recreation of a premium retreat-club brochure, rebuilt as a warm, editorial landing page with hand-drawn illustrations.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -12,7 +12,13 @@
 </head>
 <body>
 
-<a class="back-link" href="https://aris901.github.io/arielportofolio/#projects">← Back to portfolio</a>
+<a class="back-link" href="https://aris901.github.io/arielportofolio/#projects" data-i18n="backLink">← Back to portfolio</a>
+
+<select class="lang-select" id="langSelect" aria-label="Language">
+  <option value="en">EN</option>
+  <option value="ru">RU</option>
+  <option value="fr">FR</option>
+</select>
 
 <header class="nav-wrap">
   <nav class="nav">
@@ -27,12 +33,12 @@
       <span></span><span></span><span></span>
     </button>
     <div class="nav-links" id="navLinks">
-      <a href="#philosophy">Philosophy</a>
-      <a href="#tiers">Programs</a>
-      <a href="#venue">The Lodge</a>
-      <a href="#contact">Contact</a>
+      <a href="#philosophy" data-i18n="nav.philosophy">Philosophy</a>
+      <a href="#tiers" data-i18n="nav.programs">Programs</a>
+      <a href="#venue" data-i18n="nav.lodge">The Lodge</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
     </div>
-    <a href="#contact" class="btn-outline nav-cta">Get in Touch</a>
+    <a href="#contact" class="btn-outline nav-cta" data-i18n="nav.getInTouch">Get in Touch</a>
   </nav>
 </header>
 
@@ -41,15 +47,15 @@
   <!-- HERO -->
   <section class="hero">
     <div class="hero-inner">
-      <p class="eyebrow">A private club for premium group retreats</p>
-      <h1>Solstice Retreat Club</h1>
-      <p class="hero-desc">
+      <p class="eyebrow" data-i18n="hero.eyebrow">A private club for premium group retreats</p>
+      <h1 data-i18n="hero.title">Solstice Retreat Club</h1>
+      <p class="hero-desc" data-i18n="hero.desc">
         We host the operations, the logistics, and the land — so retreat leaders can focus only on
         their people, their energy, and their practice.
       </p>
       <div class="hero-actions">
-        <a href="#tiers" class="btn-solid">View Programs</a>
-        <a href="#philosophy" class="btn-outline">Our Philosophy →</a>
+        <a href="#tiers" class="btn-solid" data-i18n="hero.cta1">View Programs</a>
+        <a href="#philosophy" class="btn-outline" data-i18n="hero.cta2">Our Philosophy →</a>
       </div>
     </div>
     <svg class="hero-shape" viewBox="0 0 1600 220" preserveAspectRatio="none" aria-hidden="true">
@@ -68,12 +74,12 @@
   <section class="section section-olive" id="philosophy">
     <div class="split">
       <div class="split-copy">
-        <span class="kicker">Our Philosophy</span>
-        <h2>Presence is the new luxury.</h2>
-        <p>What we value most can't be counterfeited, and it can't be bought as a standard package.
+        <span class="kicker" data-i18n="philosophy.kicker">Our Philosophy</span>
+        <h2 data-i18n="philosophy.title">Presence is the new luxury.</h2>
+        <p data-i18n="philosophy.p1">What we value most can't be counterfeited, and it can't be bought as a standard package.
           It's carried through people, through land, through a culture of hospitality — real food,
           a quiet shoreline, a fire under real stars.</p>
-        <p>Solstice exists for the moments a glossy itinerary can't manufacture: space, time, and the
+        <p data-i18n="philosophy.p2">Solstice exists for the moments a glossy itinerary can't manufacture: space, time, and the
           feeling of arriving somewhere that was actually expecting you.</p>
       </div>
       <div class="split-art">
@@ -98,14 +104,14 @@
         </svg>
       </div>
       <div class="split-copy">
-        <span class="kicker">The Offer</span>
-        <h2>Your focus: people. Our focus: everything else.</h2>
-        <p><strong>Your focus</strong> — the people, the energy, the practice you lead.</p>
-        <p><strong>Our care</strong> — every part of the host side and on-the-ground operations.</p>
+        <span class="kicker" data-i18n="offer.kicker">The Offer</span>
+        <h2 data-i18n="offer.title">Your focus: people. Our focus: everything else.</h2>
+        <p data-i18n="offer.p1" data-i18n-html="true"><strong>Your focus</strong> — the people, the energy, the practice you lead.</p>
+        <p data-i18n="offer.p2" data-i18n-html="true"><strong>Our care</strong> — every part of the host side and on-the-ground operations.</p>
         <ul class="check-list">
-          <li>Freedom from organizational overhead</li>
-          <li>Service and comfort built for your group</li>
-          <li>A setting that adds to your retreat, not around it</li>
+          <li data-i18n="offer.c1">Freedom from organizational overhead</li>
+          <li data-i18n="offer.c2">Service and comfort built for your group</li>
+          <li data-i18n="offer.c3">A setting that adds to your retreat, not around it</li>
         </ul>
       </div>
     </div>
@@ -114,33 +120,33 @@
   <!-- PRICING TIERS -->
   <section class="section section-olive" id="tiers">
     <div class="section-head center">
-      <span class="kicker">Programs</span>
-      <h2>Two ways to host with us</h2>
+      <span class="kicker" data-i18n="tiers.kicker">Programs</span>
+      <h2 data-i18n="tiers.title">Two ways to host with us</h2>
     </div>
     <div class="tiers-grid">
       <article class="tier-card">
-        <h3>Essential</h3>
-        <p class="tier-desc">Lodging and meals, with full run of the grounds.</p>
+        <h3 data-i18n="tiers.essential.name">Essential</h3>
+        <p class="tier-desc" data-i18n="tiers.essential.desc">Lodging and meals, with full run of the grounds.</p>
         <ul class="tier-features">
-          <li>Shared or private lodging</li>
-          <li>Full board, three meals a day</li>
-          <li>Access to communal hall &amp; fire circle</li>
-          <li>Standard booking terms</li>
+          <li data-i18n="tiers.essential.f1">Shared or private lodging</li>
+          <li data-i18n="tiers.essential.f2">Full board, three meals a day</li>
+          <li data-i18n="tiers.essential.f3">Access to communal hall &amp; fire circle</li>
+          <li data-i18n="tiers.essential.f4">Standard booking terms</li>
         </ul>
-        <a href="#contact" class="btn-outline">Enquire</a>
+        <a href="#contact" class="btn-outline" data-i18n="tiers.enquire">Enquire</a>
       </article>
       <article class="tier-card featured">
-        <span class="tier-badge">Signature</span>
-        <h3>Signature Edition</h3>
-        <p class="tier-desc">Everything in Essential, plus a fully hosted experience.</p>
+        <span class="tier-badge" data-i18n="tiers.signature.badge">Signature</span>
+        <h3 data-i18n="tiers.signature.name">Signature Edition</h3>
+        <p class="tier-desc" data-i18n="tiers.signature.desc">Everything in Essential, plus a fully hosted experience.</p>
         <ul class="tier-features">
-          <li>Curated welcome dinner service</li>
-          <li>Yoga hall &amp; sound equipment included</li>
-          <li>Fireside evening service</li>
-          <li>One signature excursion included</li>
-          <li>Complimentary organizer suite (10+ guests)</li>
+          <li data-i18n="tiers.signature.f1">Curated welcome dinner service</li>
+          <li data-i18n="tiers.signature.f2">Yoga hall &amp; sound equipment included</li>
+          <li data-i18n="tiers.signature.f3">Fireside evening service</li>
+          <li data-i18n="tiers.signature.f4">One signature excursion included</li>
+          <li data-i18n="tiers.signature.f5">Complimentary organizer suite (10+ guests)</li>
         </ul>
-        <a href="#contact" class="btn-solid">Enquire</a>
+        <a href="#contact" class="btn-solid" data-i18n="tiers.enquire">Enquire</a>
       </article>
     </div>
   </section>
@@ -148,13 +154,13 @@
   <!-- SIGNATURE EXPERIENCES -->
   <section class="section" id="experiences">
     <div class="section-head">
-      <span class="kicker">Signature Experiences</span>
-      <h2>Two evenings your group will talk about for years</h2>
+      <span class="kicker" data-i18n="experiences.kicker">Signature Experiences</span>
+      <h2 data-i18n="experiences.title">Two evenings your group will talk about for years</h2>
     </div>
 
     <div class="experience">
-      <h3>Sunset Beach Picnic</h3>
-      <p>A private table set directly on the sand, timed to the light: low cushions, warm textiles,
+      <h3 data-i18n="experiences.picnic.title">Sunset Beach Picnic</h3>
+      <p data-i18n="experiences.picnic.desc">A private table set directly on the sand, timed to the light: low cushions, warm textiles,
         a fixed tasting menu, and nothing between your group and the horizon.</p>
       <div class="thumb-row">
         <svg viewBox="0 0 100 100" class="thumb blob-3" aria-hidden="true"><rect width="100" height="100" fill="var(--gold-dim)"/><path d="M10 70 H90 M20 55 L50 30 L80 55" stroke="var(--gold)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -165,8 +171,8 @@
     </div>
 
     <div class="experience">
-      <h3>Traditional Cooking Workshop</h3>
-      <p>Your group splits into teams and cooks alongside a local host — over an open flame, with
+      <h3 data-i18n="experiences.cooking.title">Traditional Cooking Workshop</h3>
+      <p data-i18n="experiences.cooking.desc">Your group splits into teams and cooks alongside a local host — over an open flame, with
         recipes carried through family rather than written down. Ends the way it should: at a shared table.</p>
       <div class="thumb-row">
         <svg viewBox="0 0 100 100" class="thumb blob-2" aria-hidden="true"><rect width="100" height="100" fill="var(--olive-dim)"/><circle cx="50" cy="55" r="20" fill="none" stroke="var(--cream)" stroke-width="3"/><path d="M50 35 V25" stroke="var(--cream)" stroke-width="3"/></svg>
@@ -180,28 +186,28 @@
   <!-- SIGNATURE JOURNEYS -->
   <section class="section section-olive" id="journeys">
     <div class="section-head center">
-      <span class="kicker">Authored Journeys</span>
-      <h2>Two routes off the tourist map</h2>
+      <span class="kicker" data-i18n="journeys.kicker">Authored Journeys</span>
+      <h2 data-i18n="journeys.title">Two routes off the tourist map</h2>
     </div>
     <div class="journeys-grid">
       <article class="journey-card">
         <svg viewBox="0 0 80 80" class="journey-icon" aria-hidden="true">
           <path d="M10 60 L28 24 L40 44 L50 20 L70 60 Z" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linejoin="round"/>
         </svg>
-        <h3>Wild Ridge Trail</h3>
-        <p>A slow ascent through forest and waterfall, ending at a family homestead — a shared
+        <h3 data-i18n="journeys.ridge.title">Wild Ridge Trail</h3>
+        <p data-i18n="journeys.ridge.desc">A slow ascent through forest and waterfall, ending at a family homestead — a shared
           meal in the yard, and an easy walk back down through the trees at dusk.</p>
-        <span class="journey-price">Priced per group</span>
+        <span class="journey-price" data-i18n="journeys.pricedPerGroup">Priced per group</span>
       </article>
       <article class="journey-card">
         <svg viewBox="0 0 80 80" class="journey-icon" aria-hidden="true">
           <rect x="20" y="18" width="40" height="46" rx="2" fill="none" stroke="var(--gold)" stroke-width="2"/>
           <path d="M28 30 H52 M28 40 H52 M28 50 H44" stroke="var(--gold)" stroke-width="2" opacity="0.8"/>
         </svg>
-        <h3>Sacred Grove Walk</h3>
-        <p>A quiet route through old chapels and untouched groves that don't appear on the usual
+        <h3 data-i18n="journeys.grove.title">Sacred Grove Walk</h3>
+        <p data-i18n="journeys.grove.desc">A quiet route through old chapels and untouched groves that don't appear on the usual
           maps — a walking meditation through the region's oldest stones.</p>
-        <span class="journey-price">Priced per group</span>
+        <span class="journey-price" data-i18n="journeys.pricedPerGroup">Priced per group</span>
       </article>
     </div>
   </section>
@@ -209,38 +215,38 @@
   <!-- VENUE -->
   <section class="section" id="venue">
     <div class="section-head center">
-      <span class="kicker">The Property</span>
-      <h2>Aqua Ridge Lodge</h2>
-      <p class="section-desc">A quiet, gated retreat five minutes from the shore — private enough to hear yourself think.</p>
+      <span class="kicker" data-i18n="venue.kicker">The Property</span>
+      <h2 data-i18n="venue.title">Aqua Ridge Lodge</h2>
+      <p class="section-desc" data-i18n="venue.desc">A quiet, gated retreat five minutes from the shore — private enough to hear yourself think.</p>
     </div>
 
     <div class="infra-grid">
       <div class="infra-card">
-        <h3>Accommodation</h3>
+        <h3 data-i18n="venue.accommodation.title">Accommodation</h3>
         <ul>
-          <li>10 two-room barn houses, private kitchen &amp; deck</li>
-          <li>2 organizer suites with private entrance</li>
+          <li data-i18n="venue.accommodation.i1">10 two-room barn houses, private kitchen &amp; deck</li>
+          <li data-i18n="venue.accommodation.i2">2 organizer suites with private entrance</li>
         </ul>
       </div>
       <div class="infra-card">
-        <h3>Common Areas</h3>
+        <h3 data-i18n="venue.common.title">Common Areas</h3>
         <ul>
-          <li>Multi-use hall (75 capacity)</li>
-          <li>Fire circle, hammocks &amp; wild beach path</li>
+          <li data-i18n="venue.common.i1">Multi-use hall (75 capacity)</li>
+          <li data-i18n="venue.common.i2">Fire circle, hammocks &amp; wild beach path</li>
         </ul>
       </div>
       <div class="infra-card">
-        <h3>Safety</h3>
+        <h3 data-i18n="venue.safety.title">Safety</h3>
         <ul>
-          <li>Gated grounds, 24/7 camera coverage</li>
-          <li>Free parking, stable Wi-Fi</li>
+          <li data-i18n="venue.safety.i1">Gated grounds, 24/7 camera coverage</li>
+          <li data-i18n="venue.safety.i2">Free parking, stable Wi-Fi</li>
         </ul>
       </div>
       <div class="infra-card">
-        <h3>Location</h3>
+        <h3 data-i18n="venue.location.title">Location</h3>
         <ul>
-          <li>300 m to the shore</li>
-          <li>15 min to the nearest town</li>
+          <li data-i18n="venue.location.i1">300 m to the shore</li>
+          <li data-i18n="venue.location.i2">15 min to the nearest town</li>
         </ul>
       </div>
     </div>
@@ -261,7 +267,7 @@
         <path d="M4 29 L14 13 L20 21 L26 11 L36 29 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
       </svg>
       <h2>Solstice Retreat Club</h2>
-      <p class="quote-tag">create honestly.</p>
+      <p class="quote-tag" data-i18n="quote.tag">create honestly.</p>
     </div>
     <div class="quote-art">
       <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -270,13 +276,13 @@
         <circle cx="380" cy="90" r="26" fill="none" stroke="var(--gold)" stroke-width="2"/>
         <path d="M60 300 Q120 260 180 300" stroke="var(--cream)" stroke-width="2" fill="none" opacity="0.6"/>
       </svg>
-      <blockquote>“The clearest path to an honest business is an honest life.”</blockquote>
+      <blockquote data-i18n="quote.text">“The clearest path to an honest business is an honest life.”</blockquote>
     </div>
   </section>
 
   <!-- TRUST -->
   <section class="section trust-section">
-    <p class="trust-text">
+    <p class="trust-text" data-i18n="trust.text">
       We believe the host side isn't just a place to sleep — it's part of the experience itself.
       That's why we don't sell standard packages. Every program is built to protect the organizer's
       original idea, and strengthen it through space, service, and a setting that's actually real.
@@ -286,22 +292,23 @@
   <!-- CONTACT -->
   <section class="section section-olive contact-section" id="contact">
     <div class="section-head center">
-      <span class="kicker">Get in Touch</span>
-      <h2>Let's talk about your program</h2>
-      <p class="section-desc">
+      <span class="kicker" data-i18n="contact.kicker">Get in Touch</span>
+      <h2 data-i18n="contact.title">Let's talk about your program</h2>
+      <p class="section-desc" data-i18n="contact.desc">
         Tell us your group size and dates, and we'll put together a proposal built around your retreat.
       </p>
     </div>
-    <a href="mailto:hello@solstice-retreat.example" class="btn-solid btn-lg">Email the Team</a>
-    <p class="fine-print">This is a fictional demo brand built for portfolio purposes — not a real company.</p>
+    <a href="mailto:hello@solstice-retreat.example" class="btn-solid btn-lg" data-i18n="contact.email">Email the Team</a>
+    <p class="fine-print" data-i18n="contact.finePrint">This is a fictional demo brand built for portfolio purposes — not a real company.</p>
   </section>
 
 </main>
 
 <footer class="site-footer">
-  <p>Solstice Retreat Club — a design demo built by Ariel Kalambay.</p>
+  <p data-i18n="footer.note">Solstice Retreat Club — a design demo built by Ariel Kalambay.</p>
 </footer>
 
+<script src="i18n.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
